@@ -23,10 +23,10 @@ git push origin master
 
 # 3. Install Tailwind CSS Bundle for the frontend integration
 
-We are going to use Tailwind CSS for this project
-
+We are going to use Tailwind CSS for this project 
 ``` 
 composer require symfonycasts/tailwind-bundle
 php bin/console tailwind:init
 ```
+source : [TailwindBundle](https://symfony.com/bundles/TailwindBundle/current/index.html)
 
