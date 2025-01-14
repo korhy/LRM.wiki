@@ -6,7 +6,7 @@ Create a new project with `symfony` command:
 symfony new LRM --version="7.2.*" --webapp --docker
 ```
 
-# 2.Create a new Github repository
+# 2. Create a new Github repository
 
 create a new repository on https://github.com/new  nammed “LRM”.
 Then create the README.md file and push the new project from your terminal with the folowing commands :
