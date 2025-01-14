@@ -20,3 +20,13 @@ git branch -M master
 git remote add origin git@github.com:korhy/LRM.git
 git push origin master
 ```
+
+# 3. Install Tailwind CSS Bundle for the frontend integration
+
+We are going to use Tailwind CSS for this project
+
+``` 
+composer require symfonycasts/tailwind-bundle
+php bin/console tailwind:init
+```
+
