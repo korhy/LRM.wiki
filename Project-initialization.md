@@ -1,4 +1,4 @@
-# 1. Creating Symfony Applications :
+# 1. Creating Symfony Applications
 
 Create a new project with `symfony` command:
 
